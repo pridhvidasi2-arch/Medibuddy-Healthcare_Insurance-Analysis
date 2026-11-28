@@ -313,3 +313,31 @@ Age shows the strongest positive correlation with insurance charges among these 
 
 ### Overall Conclusion
 The analysis indicates that smoking status, age, BMI and geographical region are important factors associated with healthcare insurance charges. Smoking status shows a particularly large difference in average insurance expenditure between smokers and non-smokers.
+
+## 8. Project Visualizations
+
+The following charts help explain the key patterns and insights identified during the healthcare insurance analysis.
+
+### Visualization 1
+![Visualization 1](visualizations/Screenshot%202026-11-28%20084746.png)
+
+### Visualization 2
+![Visualization 2](visualizations/Screenshot%202026-11-28%20084803.png)
+
+### Visualization 3
+![Visualization 3](visualizations/Screenshot%202026-11-28%20084829.png)
+
+### Visualization 4
+![Visualization 4](visualizations/Screenshot%202026-11-28%20084842.png)
+
+### Visualization 5
+![Visualization 5](visualizations/Screenshot%202026-11-28%20084854.png)
+
+### Visualization 6
+![Visualization 6](visualizations/Screenshot%202026-11-28%20084914.png)
+
+### Visualization 7
+![Visualization 7](visualizations/Screenshot%202026-11-28%20084942.png)
+
+### Visualization 8
+![Visualization 8](visualizations/Screenshot%202026-11-28%20150456.png)
