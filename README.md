@@ -1,2 +1,206 @@
-# Medibuddy-Healthcare_Insurance-Analysis
-Healthcare Insurance Data Analysis using Python, Pandas, NumPy, Matplotlib and Seaborn. Analyzing insurance charges, BMI, smoking habits, age and geographical patterns.
+# MediBuddy Healthcare Insurance Data Analysis
+
+## 1. Project Overview
+
+This project analyzes healthcare insurance data using Python to understand the factors associated with insurance charges.
+
+The analysis focuses on age, gender, BMI, smoking habits, number of children and geographical regions to identify patterns in insurance expenditure.
+
+The project also applies Machine Learning algorithms to predict healthcare insurance charges.
+
+## 2. Project Objectives
+
+- Analyze healthcare insurance expenditure.
+- Identify factors associated with higher insurance charges.
+- Compare insurance charges across different demographic groups.
+- Explore relationships between BMI, age and insurance expenditure.
+- Build Machine Learning models to predict insurance charges.
+- Compare model performance and identify the better-performing model.
+
+## 3. Dataset Information
+
+The project uses two Excel datasets:
+
+1. Medibuddy Insurance Data Price.xlsx
+2. Medibuddy insurance data personal details.xlsx
+
+Both datasets are connected using the Policy number column.
+
+The merged dataset contains:
+
+- **1,338 records**
+- **8 original columns**
+
+### Dataset Columns
+
+| Column | Description |
+|---|---|
+| Policy no. | Policy identification number |
+| Age | Age of policyholder |
+| Sex | Gender |
+| BMI | Body Mass Index |
+| Charges in INR | Insurance charges |
+| Children | Number of children |
+| Smoker | Smoking status |
+| Region | Geographical region |
+
+*The Excel datasets are not included in this repository. You must provide the source files locally before running the notebook.*
+
+## 4. Tools and Technologies
+
+- Python
+- Google Colab / Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Machine Learning
+
+## 5. Data Analysis Process
+
+1. Imported Python libraries.
+2. Loaded two Excel datasets.
+3. Inspected dataset structure and columns.
+4. Checked missing values and duplicate records.
+5. Compared policy records.
+6. Merged both datasets using Policy number.
+7. Performed Exploratory Data Analysis (EDA).
+8. Created charts and visualizations.
+9. Performed correlation analysis.
+10. Prepared data for Machine Learning.
+11. Applied categorical encoding.
+12. Performed train-test splitting.
+13. Trained and evaluated regression models.
+14. Applied hyperparameter tuning using GridSearchCV.
+
+## 6. Business Questions and Findings
+
+### Question 1: Does gender affect insurance charges?
+
+Male policyholders have slightly higher average insurance charges than female policyholders.
+
+However, median charges are almost identical. The dataset does not contain policy approval or rejection information, so gender-based approval decisions cannot be evaluated.
+
+### Question 2: What is the average insurance expenditure?
+
+- Total recorded insurance charges: ₹1,77,55,824.99
+- Average insurance charges per policy: ₹13,270.42
+
+### Question 3: Should insurance charges differ by geographical region?
+
+- Southeast: ₹14,735.41 average
+- Northeast: ₹13,406.38 average
+- Northwest: ₹12,417.58 average
+- Southwest: ₹12,346.94 average
+
+The Southeast region has the highest average insurance charges.
+
+### Question 4: Does the number of children influence insurance charges?
+
+Policyholders with 2 and 3 children have higher average charges than those with 0 or 1 child. The relationship is not consistently increasing.
+
+### Question 5: Is BMI related to insurance charges?
+
+BMI has a weak positive correlation with insurance charges (0.1983).
+
+BMI alone is not a strong indicator of insurance expenditure.
+
+### Question 6: Does smoking status affect insurance expenditure?
+
+- Non-smokers: approximately ₹8,434 average charges.
+- Smokers: approximately ₹32,050 average charges.
+
+Smokers have approximately 3.8 times higher average insurance charges than non-smokers.
+
+### Question 7: Does age affect insurance expenditure?
+
+Age has a weak positive correlation with insurance charges (0.2990).
+
+Average insurance charges generally increase with age, although the relationship is not perfectly linear.
+
+### Question 8: How do BMI categories relate to insurance charges?
+
+- Underweight: ₹8,657.62
+- Normal: ₹10,435.44
+- Overweight: ₹10,997.80
+- Obese: ₹15,560.93
+
+The obese category has the highest average insurance charges.
+
+## 7. Machine Learning Models
+
+Two regression algorithms were trained and evaluated.
+
+### Model 1: Linear Regression
+
+| Evaluation Metric | Result |
+|---|---:|
+| MAE | 4,181.19 |
+| MSE | 33,596,915.85 |
+| RMSE | 5,796.28 |
+| R² Score | 0.7836 |
+
+### Model 2: Random Forest Regression
+
+| Evaluation Metric | Result |
+|---|---:|
+| MAE | 2,543.98 |
+| MSE | 20,864,569.51 |
+| RMSE | 4,567.78 |
+| R² Score | 0.8656 |
+
+### 8. Hyperparameter Tuning
+
+GridSearchCV was applied to improve Random Forest model performance.
+
+Best parameters:
+
+- n_estimators: 200
+- max_depth: 5
+- min_samples_split: 5
+
+### Optimized Random Forest Results
+
+| Evaluation Metric | Result |
+|---|---:|
+| MAE | 2,564.64 |
+| MSE | 19,650,029.38 |
+| RMSE | 4,432.84 |
+| R² Score | 0.8734 |
+
+The optimized Random Forest model achieved an R² score of approximately 87.34% on the test dataset.
+
+## 9. Model Comparison
+
+The optimized Random Forest model achieved the highest R² score among the three evaluated models.
+
+It also achieved the lowest RMSE.
+
+This indicates better prediction performance on the test dataset compared with the other models.
+
+## 10. Key Business Insights
+
+1. Smoking status shows a strong association with insurance charges.
+2. Age has a positive relationship with insurance expenditure.
+3. BMI has a relatively weak linear relationship with charges.
+4. Regional differences exist in average insurance expenditure.
+5. The optimized Random Forest model performed best among the evaluated models.
+
+## 11. Conclusion
+
+This project demonstrates how Python and Machine Learning can be used to analyze healthcare insurance data and understand patterns in insurance expenditure.
+
+Exploratory Data Analysis helped identify relationships between insurance charges and customer characteristics.
+
+Machine Learning models were developed to estimate insurance charges, with the optimized Random Forest model achieving an R² score of 87.34%.
+
+The project provided practical experience in data cleaning, data analysis, visualization, feature encoding, regression modelling and model evaluation.
+
+---
+
+## 12. Author
+
+**Aspiring Data Analyst**
+
+Skills demonstrated: Python | Pandas | NumPy | EDA | Data Visualization | Machine Learning | Scikit-learn
