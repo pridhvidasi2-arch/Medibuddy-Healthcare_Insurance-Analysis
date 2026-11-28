@@ -261,3 +261,55 @@ The analysis indicates that smoking status is strongly associated with healthcar
 The findings can help insurance businesses understand customer risk patterns, evaluate pricing factors and make data-driven business decisions.
 
 **Note:** Correlation indicates association, not causation.
+
+## 7. Key Findings & Insights
+
+Based on the Exploratory Data Analysis (EDA), the following insights were identified:
+
+### 1. Gender-wise Insurance Charges
+- Average charges for males: ₹13,956.75
+- Average charges for females: ₹12,569.58
+- Male customers have higher average insurance charges.
+
+### 2. Smoking Status Analysis
+- Smokers: ₹32,050.23
+- Non-smokers: ₹8,434.27
+- Smokers have significantly higher average insurance charges.
+
+### 3. Region-wise Insurance Charges
+- Southeast: ₹14,735.41
+- Northeast: ₹13,406.38
+- Northwest: ₹12,417.58
+- Southwest: ₹12,346.94
+- Southeast has the highest average insurance charges.
+
+### 4. BMI Category Analysis
+- Underweight: ₹8,657.62
+- Normal: ₹10,435.44
+- Overweight: ₹10,997.80
+- Obese: ₹15,560.93
+- The obese category has the highest average insurance charges.
+
+### 5. Number of Children Analysis
+- 0 children: ₹12,365.98
+- 1 child: ₹12,731.17
+- 2 children: ₹15,073.56
+- 3 children: ₹15,355.32
+- 4 children: ₹13,850.66
+- 5 children: ₹8,786.04
+
+### 6. Age-wise Insurance Charges
+- Insurance charges generally show an increasing trend with age.
+- Older age groups tend to have higher average insurance charges.
+
+### 7. Correlation Analysis
+The correlation analysis identified the following relationships with insurance charges:
+
+- Age: 0.30
+- BMI: 0.20
+- Number of children: 0.07
+
+Age shows the strongest positive correlation with insurance charges among these three numerical variables.
+
+### Overall Conclusion
+The analysis indicates that smoking status, age, BMI and geographical region are important factors associated with healthcare insurance charges. Smoking status shows a particularly large difference in average insurance expenditure between smokers and non-smokers.
