@@ -204,3 +204,60 @@ The project provided practical experience in data cleaning, data analysis, visua
 **Aspiring Data Analyst**
 
 Skills demonstrated: Python | Pandas | NumPy | EDA | Data Visualization | Machine Learning | Scikit-learn
+## 5. Business Questions & Key Findings
+
+### 1. Does age affect healthcare insurance charges?
+**Finding:** Age has a positive correlation of approximately 0.30 with insurance charges. Average charges generally increase with age, although some fluctuations are observed.
+
+### 2. Do males and females have different average insurance charges?
+**Finding:**
+- Male: ₹13,956.75
+- Female: ₹12,569.58
+
+Male customers have higher average insurance charges in this dataset.
+
+### 3. Which geographical region has the highest average insurance charges?
+**Finding:**
+- Southeast: ₹14,735.41
+- Northeast: ₹13,406.38
+- Northwest: ₹12,417.58
+- Southwest: ₹12,346.94
+
+The Southeast region has the highest average insurance charges.
+
+### 4. Does smoking affect healthcare insurance charges?
+**Finding:**
+- Smokers: ₹32,050.23
+- Non-smokers: ₹8,434.27
+
+Smokers have approximately 3.8 times higher average insurance charges than non-smokers.
+
+### 5. Does BMI influence healthcare insurance charges?
+**Finding:**
+- Underweight: ₹8,657.62
+- Normal: ₹10,435.44
+- Overweight: ₹10,997.80
+- Obese: ₹15,560.93
+
+The obese BMI category has the highest average insurance charges.
+
+### 6. Does the number of children affect insurance charges?
+**Finding:** Customers with 3 children have the highest average insurance charges at ₹15,355.32. The correlation between the number of children and insurance charges is approximately 0.07.
+
+### 7. Which numerical variable has the strongest correlation with insurance charges?
+**Finding:**
+- Age: 0.30
+- BMI: 0.20
+- Children: 0.07
+
+Age has the strongest positive correlation with insurance charges among these numerical variables.
+
+---
+
+## 6. Overall Business Conclusion
+
+The analysis indicates that smoking status is strongly associated with healthcare insurance charges. Age and BMI also show positive relationships with insurance expenditure.
+
+The findings can help insurance businesses understand customer risk patterns, evaluate pricing factors and make data-driven business decisions.
+
+**Note:** Correlation indicates association, not causation.
